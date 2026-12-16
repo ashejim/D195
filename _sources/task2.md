@@ -280,7 +280,7 @@ Identify the tools, e.g., IDE, languages, libraries, etc., which will be used to
 
 (task2:C4)=
 
-#### C4 & C4A: Methods & Metrics to Evaluate Statistical Significance
+#### C4 & C4A: Methods & Metrics to Evaluate Output
 
 For each **statistical test**, provide the following information (C4):
 

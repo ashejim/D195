@@ -70,14 +70,14 @@ The only explicit requirement regarding your chosen data is that it be available
 ### Statistical test or Model
 
 From the task 2 rubric:
-> **C4:METHODS AND METRICS TO EVALUATE STATISTICAL SIGNIFICANCE**
-> *The submission thoroughly and accurately describes the methods and metrics. The description includes specific details on how the <mark style="background-color:yellow">methods and metrics will evaluate **statistical significance**.*</mark>*
+> **C4:METHODS AND METRICS TO EVALUATE OUTPUT**
+> *The submission thoroughly and accurately describes the methods and metrics. The description includes specific details on how the <mark style="background-color:yellow">methods and metrics will evaluate the **output of the data analytics solution or model**.</mark>*
 
 From the task 3 rubric: 
-> **F1:STATISTICAL SIGNIFICANCE**
-> *A thorough evaluation of the <mark style="background-color:yellow">statistical significance of the analysis is provided</mark>, and the evaluation uses accurate calculations.*
+> **F1:EVALUATION OF OUTPUT**
+> *A thorough evaluation of the <mark style="background-color:yellow">output of the data analytics solution or model is provided</mark>, and the evaluation uses calculations or metrics for accuracy.*
 
-You will need to make an argument supporting a hypothesis using appropriate data analytic methods. An inductive argument using only descriptive methods will not suffice. Ideas supportable with hypothesis testing, e.g., claims about correlations, means, proportions, etc., as using statistical significance best fits the requirements, but models can also be used.
+You will need to make an argument supporting a hypothesis using appropriate data analytic methods. An inductive argument using only descriptive methods will not suffice. Ideas supportable with hypothesis testing, e.g., claims about correlations, means, proportions, etc., or with a model evaluated by an appropriate performance metric both meet the requirements.
 
 #### Statistical Significance
 
@@ -92,7 +92,7 @@ Inferential statistical methods and testing for statistical significance are cov
 
 #### Models
 
-While the rubric explicitly requires "statistical significance," not all non-descriptive rigorous data analysis methods have a known probability space from which to derive a $p-\text{value}$, e.g., many common machine learning models; but using such (statistical or machine learning) models can satisfy the "statistical significance" requirements of tasks 2 and 3.
+The rubric requires evaluating the output of your solution or model, not necessarily statistical significance. Not all non-descriptive rigorous data analysis methods have a known probability space from which to derive a $p-\text{value}$, e.g., many common machine learning models; such (statistical or machine learning) models, evaluated with appropriate performance metrics, satisfy the requirements of tasks 2 and 3.
 <!-- OK there are some things here to get a p-value but they are sus and not highly developed; see that paper I downloaded... -->
 
 :::{margin} ML or Statistical Model?
