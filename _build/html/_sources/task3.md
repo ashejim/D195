@@ -107,7 +107,7 @@ This part describes the technical details of your applied model(s) and/or statis
 This is the most rigorously assessed section of Task 3.
 :::
 
-#### F1 Statistical Significance (or Model)
+#### F1 Evaluation of Output
 
 This section should report the results of any statistical tests or models used to support the project. In many cases, this will repeat the plan proposed in Task 2 section C4 with the addition of the results and their interpretation.
 

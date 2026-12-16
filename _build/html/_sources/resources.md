@@ -280,13 +280,13 @@ We've tried to provide everything you need here on this website as a more comple
 ```{admonition} A Welcome Email
 Welcome to D195/D502! Please review the [D195/D502 Website](https://ashejim.github.io/D195/intro.html) (D502 is the newer and nearly indentical version of D195). 
 
-The critical requirement of the capstone is applying a model or statistical test as done in your machine learning and statistics courses. Review [Task 2 section C4](https://ashejim.github.io/D195/task2.html#c4-c4a-methods-metrics-to-evaluate-statistical-significance) and watch:
+The critical requirement of the capstone is applying a model or statistical test as done in your machine learning and statistics courses. Review [Task 2 section C4](https://ashejim.github.io/D195/task2.html#c4-c4a-methods-metrics-to-evaluate-output) and watch:
 
 <iframe src="https://wgu.hosted.panopto.com/Panopto/Pages/Embed.aspx?id=12aa277b-6d29-4bef-916e-b07601467409&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all" height="336" width="600" style="border: 1px solid #464646;" allowfullscreen allow="autoplay"></iframe>
 
 And review these [examples](https://ashejim.github.io/D195/resources.html#examples). Your first step is choosing a topic.
 
-1. *Choose your dataset.* Review the [Task 1 guide page](https://ashejim.github.io/D195/task1.html) and the [Proposal (task 2)](https://ashejim.github.io/D195/task2.html) requirements (particularly [section C4](https://ashejim.github.io/D195/task2.html#c4-c4a-methods-metrics-to-evaluate-statistical-significance) requiring a model or test). You will need to support a hypothesis using a model or statistical test. So, choose data suitable for a method you are comfortable with. A popular place for datasets is kaggle.com.
+1. *Choose your dataset.* Review the [Task 1 guide page](https://ashejim.github.io/D195/task1.html) and the [Proposal (task 2)](https://ashejim.github.io/D195/task2.html) requirements (particularly [section C4](https://ashejim.github.io/D195/task2.html#c4-c4a-methods-metrics-to-evaluate-output) requiring a model or test). You will need to support a hypothesis using a model or statistical test. So, choose data suitable for a method you are comfortable with. A popular place for datasets is kaggle.com.
 2. *Explore the data* before settling on a topic. Complete your data analysis before completing the Proposal (task 2), as you won't need to anticipate results. Furthermore, completing task 3 and aligning with task 2 will be easier. 
 3. *Submit Task 1.* Compose your Topic Approval Form using the [Topic Approval Form Template](https://ashejim.github.io/D195/task1.html#submitting-the-approval-form) and submit it directly to Assessments as your Task 1. Your course instructor will either pass it or return it with comments for revision — there's no longer an email-and-sign step. You only need the Restricted Information Authorization Form if using restricted or proprietary data or information.
 

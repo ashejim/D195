@@ -13,6 +13,8 @@ exclude_patterns:
   - "**/.venv/**"
   - .history
   - "**/.history/**"
+  - student_submission
+  - "student_submission/**"
 
 # Force re-execution of notebooks on each build.
 # See https://jupyterbook.org/content/execute.html

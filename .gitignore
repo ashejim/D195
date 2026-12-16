@@ -6,3 +6,6 @@ __pycache__/
 # editor / build cruft
 .history/
 .ipynb_checkpoints/
+
+# local student work for review (FERPA) — never committed or published
+student_submission/
